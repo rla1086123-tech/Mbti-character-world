@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 배포 도메인이 정해지면 아래 Sitemap 주석을 풀고 주소를 바꿔 주세요.
+# Sitemap: https://example.com/sitemap.xml

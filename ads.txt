@@ -1,0 +1,4 @@
+# ads.txt — Google AdSense 승인 후 사용하세요.
+# 아래 pub-XXXXXXXXXXXXXXXX 부분을 본인의 AdSense 게시자 ID로 바꿔 주세요.
+# (예: pub-1234567890123456)
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
